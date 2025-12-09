@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Registration</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="icon-graduation"></i>
+                <span>EduPortal</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Register</a></li>
+                <li><a href="student-profile.html">My Profile</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1>Student Registration</h1>
+                <p>Join our community and explore amazing courses</p>
+            </div>
+
+            <form id="registrationForm" class="registration-form">
+                <!-- Personal Information Section -->
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" name="department" required>
+                            <option value="">Select your department</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Engineering">Engineering</option>
+                            <option value="Business">Business</option>
+                            <option value="Law">Law</option>
+                            <option value="Social Sciences">Social Sciences</option>
+                            <option value="Natural Sciences">Natural Sciences</option>
+                        </select>
+                        <span class="error-message" id="departmentError"></span>
+                    </div>
+                </div>
+
+                <!-- Courses Selection Section -->
+                <div class="form-section">
+                    <h3>Select Your Courses</h3>
+                    <p class="section-subtitle">Choose at least 2 courses </p>
+
+                    <div class="course-search-wrapper">
+                        <input type="search" id="courseSearch" placeholder="Search courses..." class="course-search">
+                    </div>
+
+                    <div class="courses-grid" id="coursesGrid">
+                        <div class="course-item">
+                            <input type="checkbox" id="labour-law" name="courses" value="Labour Law">
+                            <label for="labour-law">Labour Law</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="algorithm" name="courses" value="Algorithm">
+                            <label for="algorithm">Algorithm</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="civics" name="courses" value="Civics and Ethics">
+                            <label for="civics">Civics and Ethics</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="software-eng" name="courses" value="Intro to Software Engineering">
+                            <label for="software-eng">Intro to Software Engineering</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="oom" name="courses" value="Object-Oriented Methods">
+                            <label for="oom">Object-Oriented Methods</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="discrete-maths" name="courses" value="Discrete Mathematics">
+                            <label for="discrete-maths">Discrete Mathematics</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="data-structures" name="courses" value="Data Structures">
+                            <label for="data-structures">Data Structures</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="web-dev" name="courses" value="Web Development">
+                            <label for="web-dev">Web Development</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="database" name="courses" value="Database Systems">
+                            <label for="database">Database Systems</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="mobile-dev" name="courses" value="Mobile App Development">
+                            <label for="mobile-dev">Mobile App Development</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="intro-law" name="courses" value="Introduction to Law">
+                            <label for="intro-law">Introduction to Law</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="business-law" name="courses" value="Business and Company Law">
+                            <label for="business-law">Business & Company Law</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="economics" name="courses" value="Economics">
+                            <label for="economics">Economics</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="marketing" name="courses" value="Marketing">
+                            <label for="marketing">Marketing</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="accounting" name="courses" value="Accounting">
+                            <label for="accounting">Accounting</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="applied-mechanics" name="courses" value="Applied Mechanics">
+                            <label for="applied-mechanics">Applied Mechanics</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="engineering-maths" name="courses" value="Engineering Mathematics">
+                            <label for="engineering-maths">Engineering Mathematics</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="banking-strategy" name="courses" value="Banking Strategy">
+                            <label for="banking-strategy">Banking Strategy</label>
+                        </div>
+                        <div class="course-item">
+                            <input type="checkbox" id="others" name="courses" value="Other Courses">
+                            <label for="others">Other / More Courses</label>
+                        </div>
+                    </div>
+                    <span class="error-message" id="coursesError"></span>
+                    <div id="otherCourseDetails" style="display:none; margin-top:1rem;">
+                        <label for="otherDetails">If "Other / More Courses", describe:</label>
+                        <input type="text" id="otherDetails" name="otherDetails" placeholder="Describe other courses" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid var(--border-color);">
+                    </div>
+                </div>
+
+                <!-- Profile Upload Section -->
+                <div class="form-section">
+                    <h3>Profile Picture</h3>
+                    
+                    <div class="upload-area" id="uploadArea">
+                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <p>Drag and drop your profile picture here</p>
+                        <p class="small-text">or click to browse (PNG, JPG, GIF - Max 5MB)</p>
+                        <input type="file" id="profilePicture" name="profilePicture" accept="image/*" hidden>
+                    </div>
+                    
+                    <div id="imagePreview" class="image-preview" style="display: none;">
+                        <img id="previewImg" src="" alt="Profile preview">
+                        <button type="button" class="remove-image" id="removeImage">Remove</button>
+                    </div>
+                    <span class="error-message" id="imageError"></span>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit">Register Now</button>
+                <p class="register-note">Already registered? <a href="student-profile.html">View Your Profile</a> | <a href="admin-login.html">Admin Dashboard</a></p>
+            </form>
+
+            <!-- Success Message -->
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-content">
+                    <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <h2>Registration Successful!</h2>
+                    <p id="successText">Your profile has been created</p>
+                    <button type="button" class="btn-success" id="newRegistration">Register Another Student</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 EduPortal. All rights reserved.</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-storage-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="assets/firebase-config.js"></script>
+    <script src="assets/script.js"></script>
+</body>
+</html>
